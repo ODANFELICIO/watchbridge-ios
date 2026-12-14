@@ -1,0 +1,9 @@
+"/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/BLEManager.swift":
+  dependencies: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master.d"
+  objc-header: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-Swift.h"
+  swiftmodule: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge.swiftmodule"
+  const-values: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master.swiftconstvalues"
+  diagnostics: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master.dia"
+  abi-baseline-json: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge.abi.json"
+  swiftdoc: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge.swiftdoc"
+  swiftsourceinfo: "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge.swiftsourceinfo"

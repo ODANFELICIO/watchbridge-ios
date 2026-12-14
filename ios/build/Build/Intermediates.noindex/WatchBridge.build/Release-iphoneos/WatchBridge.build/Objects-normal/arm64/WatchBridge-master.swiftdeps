@@ -1,0 +1,11 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "c3c0b8d758f0eee8315e023a39bd745e2ad085a0d066af445da643214d0abbbf"
+build_start_time: [1797276293, 690900000]
+build_end_time: [1797276325, 413890000]
+inputs:
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/BLEManager.swift": [1797246311, 0]
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/HealthBridge.swift": [1797246311, 0]
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/LocalSyncServer.swift": [1797246311, 0]
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/Models.swift": [1797246311, 0]
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/Views.swift": [1797246311, 0]
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/WatchBridgeApp.swift": [1797246311, 0]

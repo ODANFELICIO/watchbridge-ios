@@ -1,0 +1,40 @@
+{
+  "" : {
+    "const-values" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master.swiftconstvalues",
+    "dependencies" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master.d",
+    "diagnostics" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master.dia",
+    "emit-module-dependencies" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master-emit-module.dia",
+    "swift-dependencies" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridge-master.swiftdeps"
+  },
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/BLEManager.swift" : {
+    "index-unit-output-path" : "/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/BLEManager.o",
+    "llvm-bc" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/BLEManager.bc",
+    "object" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/BLEManager.o"
+  },
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/HealthBridge.swift" : {
+    "index-unit-output-path" : "/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/HealthBridge.o",
+    "llvm-bc" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/HealthBridge.bc",
+    "object" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/HealthBridge.o"
+  },
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/LocalSyncServer.swift" : {
+    "index-unit-output-path" : "/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/LocalSyncServer.o",
+    "llvm-bc" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/LocalSyncServer.bc",
+    "object" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/LocalSyncServer.o"
+  },
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/Models.swift" : {
+    "index-unit-output-path" : "/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/Models.o"
+  },
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/Views.swift" : {
+    "index-unit-output-path" : "/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/Views.o",
+    "llvm-bc" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/Views.bc",
+    "object" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/Views.o"
+  },
+  "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/WatchBridge/Sources/WatchBridgeApp.swift" : {
+    "index-unit-output-path" : "/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridgeApp.o",
+    "llvm-bc" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridgeApp.bc",
+    "object" : "/Users/runner/work/watchbridge-ios/watchbridge-ios/ios/build/Build/Intermediates.noindex/WatchBridge.build/Release-iphoneos/WatchBridge.build/Objects-normal/arm64/WatchBridgeApp.o"
+  }
+}

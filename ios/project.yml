@@ -1,0 +1,45 @@
+name: WatchBridge
+options:
+  bundleIdPrefix: com.dan.watchbridge
+  deploymentTarget:
+    iOS: "17.0"
+packages: {}
+targets:
+  WatchBridge:
+    type: application
+    platform: iOS
+    sources:
+      - WatchBridge/Sources
+    entitlements:
+      path: WatchBridge/WatchBridge.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+    info:
+      path: WatchBridge/Info.plist
+      properties:
+        CFBundleDisplayName: WatchBridge
+        UIApplicationSceneManifest:
+          UIApplicationSupportsMultipleScenes: false
+        NSBluetoothAlwaysUsageDescription: "O WatchBridge usa o Bluetooth para encontrar e conversar com o seu relógio."
+        NSContactsUsageDescription: "Os contatos só são compartilhados com o seu relógio pela sua rede local, quando você liga a sincronização."
+        NSPhotoLibraryUsageDescription: "Escolha imagens para enviar ao relógio pela sua rede local."
+        NSLocalNetworkUsageDescription: "O WatchBridge sobe um servidor na sua rede local para o relógio baixar contatos e imagens."
+        NSHealthUpdateUsageDescription: "Gravar batimentos lidos do relógio no Apple Saúde."
+        NSHealthShareUsageDescription: "Ler seus dados de saúde para mostrar no painel."
+        UIBackgroundModes:
+          - bluetooth-central
+          - fetch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.dan.watchbridge.app
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  WatchBridge:
+    build:
+      targets:
+        WatchBridge: all
+    run:
+      config: Debug
+    archive:
+      config: Release
